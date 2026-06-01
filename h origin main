@@ -1,0 +1,70 @@
+[33m1784904[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m feat(chatbot): multilingual support, personalization, adaptive topics
+[33m7cc09ca[m refactor: replace openai SDK with urllib for Vercel compatibility
+[33m32ff364[m fix: pin openai==1.30.1 in both requirements.txt files for Vercel
+[33m899385c[m fix: rewrite ai-predict-growth for Vercel runtime, fix o4-mini model
+[33m9c9931f[m fix: rewrite all API handlers for Vercel Python runtime
+[33me844958[m feat: ESP32 WiFi integration with DHT22+DS18B20+MQ135, o4-mini AI analysis
+[33m63c599b[m fix: exclude flutter_app and greenpulse-air-bloom-main from Vercel upload
+[33md88efa5[m feat: full PWA app shell with Splash, Onboarding, Auth, Dashboard, Map, Chat, Calculator, Profile
+[33m9ca9892[m fix: rewrite API functions as Flask apps for Vercel Python runtime
+[33mc42fda8[m feat: add Vercel serverless Python functions for AI endpoints
+[33m15ee2cb[m fix: vercel.json for Vite/React (not Next.js)
+[33m0758a91[m feat: PWA setup, Kazakh UI, offline map cache, mock Aktau station
+[33m1077eb6[m revert: restore src to ce3703b state (before restructure/phase2)
+[33m1d38c6d[m fix: remove env var references from vercel.json (set in dashboard instead)
+[33mc9194bd[m config: add .vercelignore for deployment
+[33m97a526f[m config: add vercel.json for deployment
+[33m9be333c[m docs: Quick reference guide for Phase 2
+[33mb7515e0[m docs: README for Phase 2 completion and public visibility
+[33m23b32e4[m docs: Phase 2 deployment guide and summary
+[33m22148bd[m feat: Phase 2 complete — Next.js 15 app with scientific credibility
+[33m5a3c972[m Refine landing page content sections
+[33md43d1e4[m Update landing page and add Vercel SPA rewrites
+[33m875de65[m Update components and app
+[33ma57dc44[m feat: reorganize website structure with 7 new sections
+[33m9e71637[m fix: remove demo_sensor_data refs, use safe fallbacks in AI endpoints
+[33mce3703b[m feat: simulate CO2 and pH based on real temperature from ESP32
+[33m248a2b8[m fix: undefined-safe toFixed checks in HeroSection and DashboardSection
+[33mf2a1dd2[m fix: use .get() for sensor_data print to avoid KeyError on missing fields
+[33m58aa66f[m fix: null-safe sensor data handling + ESP32 1s interval with fake sensors
+[33mc1fa984[m fix: Prevent toFixed null crash in StationModal and AIAnalysisPanel
+[33m5b36dee[m fix: DashboardSection - add loading state to prevent toFixed null error
+[33m54db478[m fix: HeroSection - replace fake animated data with real ESP32 API data
+[33md8d056a[m fix: DashboardSection - replace fake data with real ESP32 API data
+[33m5afb2b9[m fix: Remove all demo stations from map, show only real ESP32 data
+[33mdd2dd04[m feat: ESP32 WiFi mode - POST sensor data to greenpulse server
+[33m068e73f[m fix: Remove fake demo data, show only real ESP32 sensor data
+[33mf607d13[m feat: Add BLE Bluetooth integration for ESP32 station
+[33m2835b83[m feat: Add WiFiManager for easy WiFi setup without reflashing
+[33m19cbf6d[m feat: Configure ESP32 with real WiFi and Render server URL
+[33md892ea6[m fix: Swap marker colors - ESP32 green, demo orange
+[33ma2c7c4b[m feat: Add real ESP32 station support on map
+[33m89b1339[m feat: Improve AI prompts for better structured responses
+[33mb6f7cd8[m feat: Shorten AI responses with structured format
+[33mf6eb676[m feat: Add station modal with AI analysis and prediction
+[33m0392a8a[m fix: Complete rewrite of map component to fix rendering
+[33m6f4a88e[m fix: Replace external marker icons with built-in HTML markers
+[33m80d1ae7[m fix: Fix map rendering with proper positioning
+[33md5daa6b[m fix: Fix map rendering and return to container layout
+[33mb666bf9[m fix: Restructure StationsPage layout for proper map rendering
+[33md6b40f0[m fix: Improve map container styling and add logging
+[33m6fc1d00[m fix: Remove unused StationsMap component and clean up imports
+[33med8341e[m fix: Complete map loading and initialization with vanilla Leaflet
+[33m9258e22[m feat: Complete map redesign with geolocation and full-screen layout
+[33m78be62f[m fix: Resolve react-leaflet version compatibility with React 18
+[33m899e3d6[m feat: Add interactive map with live stations and purification radius
+[33m15570b5[m feat: Significantly improve chatbot functionality with API integration
+[33m0d6cab1[m feat: Redesign market section layout - grid instead of concentric circles
+[33m1a52621[m feat: Dramatically improve market section circle numbers visibility
+[33m9a92ed4[m feat: Improve mobile calculator visibility and styling
+[33ma3f8c04[m feat: Improve CO2 calculator number visibility
+[33m702fc3c[m feat: Improve market section circle visibility and update team roles
+[33m77bf291[m feat: Add stations page with AI features and improve navigation
+[33mfbed1e5[m Add React build files - dist folder with production assets
+[33m86291e4[m Migrate to React app - update Flask routes for React build
+[33m8728057[m Redesign stations page with modern UI and improved functionality
+[33mbd8e7e0[m Fix AI integration - use Flask API instead of direct OpenAI calls
+[33m654e624[m Add routes for serving HTML pages and static files
+[33m2056a0c[m Add httpx version and robust OpenAI client error handling
+[33m8a3197e[m Fix OpenAI library compatibility and undefined variable error
+[33mc2a72c0[m Initial commit: GreenPulse project setup
